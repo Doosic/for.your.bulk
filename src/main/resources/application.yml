@@ -12,10 +12,10 @@ spring:
       connection-timeout: 20000
       maximum-pool-size: 10
   rabbitmq:
-    host: ${RABBITMQ_HOST:172.30.1.85}
+    host: ${RABBITMQ_HOST:localhost}
     port: ${RABBITMQ_PORT:5672}
-    username: ${RABBITMQ_USERNAME:bulk}
-    password: ${RABBITMQ_PASSWORD:bulk1234}
+    username: ${RABBITMQ_USERNAME:guest}
+    password: ${RABBITMQ_PASSWORD:guest}
   sql:
     init:
       mode: never
