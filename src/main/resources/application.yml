@@ -1,3 +1,7 @@
+server:
+  port: 30105
+  title: bulk.master
+
 spring:
   application:
     name: bulk.manager
