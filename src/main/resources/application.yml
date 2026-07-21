@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: bulk.manager
+  config:
+    import: optional:file:.env[.properties]
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: ${DB_URL:jdbc:postgresql://172.30.1.85:5432/rag}
+    username: ${DB_USERNAME:admin}
+    password: ${DB_PASSWORD:admin}
+    hikari:
+      connection-timeout: 20000
+      maximum-pool-size: 10
+  rabbitmq:
+    host: ${RABBITMQ_HOST:172.30.1.85}
+    port: ${RABBITMQ_PORT:5672}
+    username: ${RABBITMQ_USERNAME:bulk}
+    password: ${RABBITMQ_PASSWORD:bulk1234}
+  sql:
+    init:
+      mode: never
+
+logging:
+  level:
+    root: info
